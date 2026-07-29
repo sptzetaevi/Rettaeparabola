@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retta ed equazioni di secondo grado</title>
+<style>
+:root{
+  --bg:#f3f6fb;
+  --card:#ffffff;
+  --text:#172033;
+  --muted:#5e6a7d;
+  --primary:#2457d6;
+  --primary-dark:#173d98;
+  --line:#d9e1ee;
+  --soft:#edf3ff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.55;
+}
+header{
+  background:linear-gradient(135deg,var(--primary-dark),#3270f2);
+  color:white;
+  padding:52px 20px;
+}
+.wrap{
+  max-width:1100px;
+  margin:auto;
+}
+h1{
+  margin:0 0 12px;
+  font-size:clamp(2.2rem,5vw,3.8rem);
+  line-height:1.08;
+}
+header p{
+  margin:0;
+  max-width:850px;
+  font-size:1.15rem;
+}
+main{
+  max-width:1100px;
+  margin:auto;
+  padding:34px 16px 50px;
+}
+.intro{
+  background:white;
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:20px;
+  margin-bottom:24px;
+  box-shadow:0 10px 28px rgba(30,48,85,.08);
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:22px;
+  display:flex;
+  flex-direction:column;
+  min-height:330px;
+  box-shadow:0 10px 28px rgba(30,48,85,.09);
+}
+.number{
+  width:46px;
+  height:46px;
+  border-radius:50%;
+  background:var(--soft);
+  color:var(--primary-dark);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:1.3rem;
+  font-weight:bold;
+  margin-bottom:14px;
+}
+.card h2{
+  margin:0 0 10px;
+  font-size:1.45rem;
+}
+.card p{
+  color:var(--muted);
+  margin:0 0 14px;
+}
+.card ul{
+  padding-left:20px;
+  margin:0 0 20px;
+}
+.card a{
+  margin-top:auto;
+  display:block;
+  text-align:center;
+  text-decoration:none;
+  background:var(--primary);
+  color:white;
+  padding:12px 15px;
+  border-radius:11px;
+  font-weight:bold;
+}
+.card a:hover{
+  background:var(--primary-dark);
+}
+.highlight{
+  background:#fff7d8;
+  border-left:5px solid #d5a900;
+  padding:11px 13px;
+  border-radius:9px;
+  margin-top:8px;
+  color:var(--text)!important;
+}
+footer{
+  text-align:center;
+  color:var(--muted);
+  padding:24px 16px;
+}
+@media(max-width:850px){
+  .grid{grid-template-columns:1fr}
+  .card{min-height:auto}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Retta ed equazioni di secondo grado</h1>
+    <p>Tre attività interattive per passare dalla rappresentazione della retta alla risoluzione e alla rappresentazione grafica delle equazioni di secondo grado.</p>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <h2>Percorso di lavoro</h2>
+    <p>Le attività possono essere svolte in ordine. Ogni pagina contiene video, spiegazioni, esercizi con verifica e soluzioni guidate.</p>
+  </section>
+
+  <section class="grid">
+    <article class="card">
+      <div class="number">1</div>
+      <h2>Rappresentazione della retta</h2>
+      <p>Attività dedicata alla rappresentazione della retta nel piano cartesiano.</p>
+      <ul>
+        <li>scelta dei valori di x;</li>
+        <li>calcolo dei valori di y;</li>
+        <li>individuazione dei punti;</li>
+        <li>verifica della loro appartenenza alla retta.</li>
+      </ul>
+      <a href="https://sptzetaevi.github.io/RETTAEQUAZIONEEDESERCIZI/" target="_blank" rel="noopener">Apri l’attività sulla retta</a>
+    </article>
+
+    <article class="card">
+      <div class="number">2</div>
+      <h2>Soluzione analitica delle equazioni di secondo grado</h2>
+      <p>Attività dedicata alla risoluzione delle equazioni di secondo grado complete e incomplete.</p>
+      <ul>
+        <li>riconoscimento dei coefficienti;</li>
+        <li>attenzione ai segni;</li>
+        <li>formula risolutiva;</li>
+        <li>equazioni in cui manca b o c.</li>
+      </ul>
+      <a href="https://sptzetaevi.github.io/equazioni2gradoananlitici/" target="_blank" rel="noopener">Apri gli esercizi analitici</a>
+    </article>
+
+    <article class="card">
+      <div class="number">3</div>
+      <h2>Rappresentazione grafica della parabola</h2>
+      <p>Attività dedicata alla rappresentazione nel piano cartesiano delle equazioni di secondo grado.</p>
+      <p class="highlight"><strong>Un’equazione di secondo grado rappresentata graficamente dà origine a una parabola:</strong> le due espressioni indicano quindi lo stesso oggetto visto dal punto di vista algebrico e grafico.</p>
+      <ul>
+        <li>intersezioni con l’asse x;</li>
+        <li>intersezione con l’asse y;</li>
+        <li>calcolo del vertice;</li>
+        <li>disegno della parabola.</li>
+      </ul>
+      <a href="https://sptzetaevi.github.io/Graficapaparabola/" target="_blank" rel="noopener">Apri l’attività sulla parabola</a>
+    </article>
+  </section>
+</main>
+
+<footer>
+  Percorso didattico su retta, equazioni di secondo grado e parabola.
+</footer>
+</body>
+</html>
